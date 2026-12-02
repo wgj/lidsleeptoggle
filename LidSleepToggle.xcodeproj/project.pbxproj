@@ -1,0 +1,610 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		37D4B60BEDDBCE81409D310B /* KeepAwakeState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A0F7B5F21746B3F6EA10F8 /* KeepAwakeState.swift */; };
+		38CEE9C7D170694BE52FEF1C /* SleepHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439ADF1C83FBCE29A5EF338C /* SleepHelper.swift */; };
+		49D6EE760E97BDDAF6E1B5C8 /* io.wgj.LidSleepToggle.Helper.plist in CopyFiles */ = {isa = PBXBuildFile; fileRef = F4D63061DA0AA968A85A978F /* io.wgj.LidSleepToggle.Helper.plist */; };
+		52980D3654A30633A019CF4D /* KeepAwakeControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8974515580E6117941B09BA2 /* KeepAwakeControl.swift */; };
+		5C4DEC76C5A84CBAB9A1A59F /* SleepSetting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A6D051BDB842FB52ADE8BBB /* SleepSetting.swift */; };
+		661382020E1B7FED7055B20D /* HelperConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBD922EB76E45B5183140137 /* HelperConnection.swift */; };
+		79F171E907BF45CC8C367CA0 /* SetKeepAwakeIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1295BC61552E368D672E51FE /* SetKeepAwakeIntent.swift */; };
+		80DDF0F02C55FA394BEA04E1 /* HelperConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBD922EB76E45B5183140137 /* HelperConnection.swift */; };
+		89376C8A1C4C9EE96F8D29BF /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14CF51C0D0B0435A1A7EC59D /* SetupView.swift */; };
+		94353BA633F9A8BAA53E3D30 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D8A7919496804425482D5B9 /* main.swift */; };
+		AB0A4974408857C3916DA766 /* SleepSetting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A6D051BDB842FB52ADE8BBB /* SleepSetting.swift */; };
+		C53CA38F2275F08DB23DF3C9 /* SleepSetting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A6D051BDB842FB52ADE8BBB /* SleepSetting.swift */; };
+		CEE1BC4C3E1EBA78398A7F29 /* LidSleepToggleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6AB70BF03731B6F56ACAF5B /* LidSleepToggleApp.swift */; };
+		E406C0A083B1ECB0B99115A9 /* LidSleepToggleHelper in Embed Dependencies */ = {isa = PBXBuildFile; fileRef = 6DB4A7B2F475BA70D10F2E52 /* LidSleepToggleHelper */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F013BF91641DEE91048E06F6 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 07A7DC5909365B970639BBF1 /* AppIcon.icon */; };
+		FC4901D6BE410DDC7D3AFA3B /* LidSleepToggleControl.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8F600D8FF16A55EF64312A28 /* LidSleepToggleControl.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FFF10285575499E38075C003 /* HelperConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBD922EB76E45B5183140137 /* HelperConnection.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		238EDBB9831E1D4AF205525D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3F7ABFFBE7AC02C772FD1264 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D7447691B230C8AFD658D82;
+			remoteInfo = LidSleepToggleControl;
+		};
+		C5677A532DE09A6743F4E749 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3F7ABFFBE7AC02C772FD1264 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 58B8CAE771D91DBA915657ED;
+			remoteInfo = LidSleepToggleHelper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		78D09203DD32FEE863F16B84 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchDaemons;
+			dstSubfolderSpec = 1;
+			files = (
+				49D6EE760E97BDDAF6E1B5C8 /* io.wgj.LidSleepToggle.Helper.plist in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9EDCF318A1B90EA79DC4932 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FC4901D6BE410DDC7D3AFA3B /* LidSleepToggleControl.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F597C76C6BF1410C82588338 /* Embed Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchServices;
+			dstSubfolderSpec = 1;
+			files = (
+				E406C0A083B1ECB0B99115A9 /* LidSleepToggleHelper in Embed Dependencies */,
+			);
+			name = "Embed Dependencies";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		07A7DC5909365B970639BBF1 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		1295BC61552E368D672E51FE /* SetKeepAwakeIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetKeepAwakeIntent.swift; sourceTree = "<group>"; };
+		14CF51C0D0B0435A1A7EC59D /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		1A6D051BDB842FB52ADE8BBB /* SleepSetting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepSetting.swift; sourceTree = "<group>"; };
+		439ADF1C83FBCE29A5EF338C /* SleepHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepHelper.swift; sourceTree = "<group>"; };
+		4D8A7919496804425482D5B9 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		6DB4A7B2F475BA70D10F2E52 /* LidSleepToggleHelper */ = {isa = PBXFileReference; includeInIndex = 0; path = LidSleepToggleHelper; sourceTree = BUILT_PRODUCTS_DIR; };
+		8974515580E6117941B09BA2 /* KeepAwakeControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepAwakeControl.swift; sourceTree = "<group>"; };
+		8F600D8FF16A55EF64312A28 /* LidSleepToggleControl.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LidSleepToggleControl.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3A0F7B5F21746B3F6EA10F8 /* KeepAwakeState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepAwakeState.swift; sourceTree = "<group>"; };
+		CF29E9EC6C364CC0337C2A05 /* LidSleepToggle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LidSleepToggle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D6AB70BF03731B6F56ACAF5B /* LidSleepToggleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LidSleepToggleApp.swift; sourceTree = "<group>"; };
+		E7FE0EF320CE5C7B176B4D9B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F4D63061DA0AA968A85A978F /* io.wgj.LidSleepToggle.Helper.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = io.wgj.LidSleepToggle.Helper.plist; sourceTree = "<group>"; };
+		FBD922EB76E45B5183140137 /* HelperConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperConnection.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2C391DFFDB9F35F7166B24C4 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				FBD922EB76E45B5183140137 /* HelperConnection.swift */,
+				1A6D051BDB842FB52ADE8BBB /* SleepSetting.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		59775198430A814516146277 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CF29E9EC6C364CC0337C2A05 /* LidSleepToggle.app */,
+				8F600D8FF16A55EF64312A28 /* LidSleepToggleControl.appex */,
+				6DB4A7B2F475BA70D10F2E52 /* LidSleepToggleHelper */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6DCC14CDACB17DC8FAD592EE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				07A7DC5909365B970639BBF1 /* AppIcon.icon */,
+				B3A0F7B5F21746B3F6EA10F8 /* KeepAwakeState.swift */,
+				D6AB70BF03731B6F56ACAF5B /* LidSleepToggleApp.swift */,
+				14CF51C0D0B0435A1A7EC59D /* SetupView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7900CE9FAB5A662AD95A15F8 /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				F4D63061DA0AA968A85A978F /* io.wgj.LidSleepToggle.Helper.plist */,
+				4D8A7919496804425482D5B9 /* main.swift */,
+				439ADF1C83FBCE29A5EF338C /* SleepHelper.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		A50D248E519149952B579351 = {
+			isa = PBXGroup;
+			children = (
+				6DCC14CDACB17DC8FAD592EE /* App */,
+				B4F5F0574715C38FAB532770 /* Control */,
+				7900CE9FAB5A662AD95A15F8 /* Helper */,
+				2C391DFFDB9F35F7166B24C4 /* Shared */,
+				59775198430A814516146277 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B4F5F0574715C38FAB532770 /* Control */ = {
+			isa = PBXGroup;
+			children = (
+				E7FE0EF320CE5C7B176B4D9B /* Info.plist */,
+				8974515580E6117941B09BA2 /* KeepAwakeControl.swift */,
+				1295BC61552E368D672E51FE /* SetKeepAwakeIntent.swift */,
+			);
+			path = Control;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3D7447691B230C8AFD658D82 /* LidSleepToggleControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 949B10DAAEB321944CEFA624 /* Build configuration list for PBXNativeTarget "LidSleepToggleControl" */;
+			buildPhases = (
+				A2BB6422A5E3336E2F533CDF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LidSleepToggleControl;
+			packageProductDependencies = (
+			);
+			productName = LidSleepToggleControl;
+			productReference = 8F600D8FF16A55EF64312A28 /* LidSleepToggleControl.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		58B8CAE771D91DBA915657ED /* LidSleepToggleHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDFED0D47D2BD556A607B066 /* Build configuration list for PBXNativeTarget "LidSleepToggleHelper" */;
+			buildPhases = (
+				BA83F51BF714C7F5B42B525C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LidSleepToggleHelper;
+			packageProductDependencies = (
+			);
+			productName = LidSleepToggleHelper;
+			productReference = 6DB4A7B2F475BA70D10F2E52 /* LidSleepToggleHelper */;
+			productType = "com.apple.product-type.tool";
+		};
+		D0375C9F3727FF815C26240A /* LidSleepToggle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F57D95AE25EEA5AFEF2AA90C /* Build configuration list for PBXNativeTarget "LidSleepToggle" */;
+			buildPhases = (
+				55139EC45D8B0D3E74F6BB47 /* Sources */,
+				E6D5A566AD1E4921EEFB3AF6 /* Resources */,
+				78D09203DD32FEE863F16B84 /* CopyFiles */,
+				D9EDCF318A1B90EA79DC4932 /* Embed Foundation Extensions */,
+				F597C76C6BF1410C82588338 /* Embed Dependencies */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4A2300A6C66E2109657835D5 /* PBXTargetDependency */,
+				6F8E5EFF463FCC92B15B99D4 /* PBXTargetDependency */,
+			);
+			name = LidSleepToggle;
+			packageProductDependencies = (
+			);
+			productName = LidSleepToggle;
+			productReference = CF29E9EC6C364CC0337C2A05 /* LidSleepToggle.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3F7ABFFBE7AC02C772FD1264 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3D7447691B230C8AFD658D82 = {
+						DevelopmentTeam = 67V88L98W6;
+						ProvisioningStyle = Manual;
+					};
+					58B8CAE771D91DBA915657ED = {
+						DevelopmentTeam = 67V88L98W6;
+						ProvisioningStyle = Manual;
+					};
+					D0375C9F3727FF815C26240A = {
+						DevelopmentTeam = 67V88L98W6;
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = A474A3A6EFE9A7ACF2E13D4F /* Build configuration list for PBXProject "LidSleepToggle" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A50D248E519149952B579351;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 59775198430A814516146277 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D0375C9F3727FF815C26240A /* LidSleepToggle */,
+				3D7447691B230C8AFD658D82 /* LidSleepToggleControl */,
+				58B8CAE771D91DBA915657ED /* LidSleepToggleHelper */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E6D5A566AD1E4921EEFB3AF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F013BF91641DEE91048E06F6 /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		55139EC45D8B0D3E74F6BB47 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				661382020E1B7FED7055B20D /* HelperConnection.swift in Sources */,
+				37D4B60BEDDBCE81409D310B /* KeepAwakeState.swift in Sources */,
+				CEE1BC4C3E1EBA78398A7F29 /* LidSleepToggleApp.swift in Sources */,
+				89376C8A1C4C9EE96F8D29BF /* SetupView.swift in Sources */,
+				5C4DEC76C5A84CBAB9A1A59F /* SleepSetting.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2BB6422A5E3336E2F533CDF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80DDF0F02C55FA394BEA04E1 /* HelperConnection.swift in Sources */,
+				52980D3654A30633A019CF4D /* KeepAwakeControl.swift in Sources */,
+				79F171E907BF45CC8C367CA0 /* SetKeepAwakeIntent.swift in Sources */,
+				C53CA38F2275F08DB23DF3C9 /* SleepSetting.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BA83F51BF714C7F5B42B525C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FFF10285575499E38075C003 /* HelperConnection.swift in Sources */,
+				38CEE9C7D170694BE52FEF1C /* SleepHelper.swift in Sources */,
+				AB0A4974408857C3916DA766 /* SleepSetting.swift in Sources */,
+				94353BA633F9A8BAA53E3D30 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4A2300A6C66E2109657835D5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D7447691B230C8AFD658D82 /* LidSleepToggleControl */;
+			targetProxy = 238EDBB9831E1D4AF205525D /* PBXContainerItemProxy */;
+		};
+		6F8E5EFF463FCC92B15B99D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 58B8CAE771D91DBA915657ED /* LidSleepToggleHelper */;
+			targetProxy = C5677A532DE09A6743F4E749 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		19F341DC2D47641B08AEB4F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Control.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Control/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.wgj.LidSleepToggle.Control;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		327BB16AC47B909CFDED42E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 67V88L98W6;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		573075C9D3AF07CB41ECD25D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 67V88L98W6;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		698EF85EC67C473DE659F5F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.wgj.LidSleepToggle.Helper;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		C61091FBCA34AE1CE4DE0659 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Control.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Control/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.wgj.LidSleepToggle.Control;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		E3D571FCB51AF6730FC836AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.wgj.LidSleepToggle.Helper;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		E957597E4619F3B099CE2831 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Lid Sleep Toggle";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.wgj.LidSleepToggle;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		EC5CE19D57DFF8C5673D7C3D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Lid Sleep Toggle";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.wgj.LidSleepToggle;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		949B10DAAEB321944CEFA624 /* Build configuration list for PBXNativeTarget "LidSleepToggleControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19F341DC2D47641B08AEB4F4 /* Debug */,
+				C61091FBCA34AE1CE4DE0659 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A474A3A6EFE9A7ACF2E13D4F /* Build configuration list for PBXProject "LidSleepToggle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				327BB16AC47B909CFDED42E9 /* Debug */,
+				573075C9D3AF07CB41ECD25D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DDFED0D47D2BD556A607B066 /* Build configuration list for PBXNativeTarget "LidSleepToggleHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				698EF85EC67C473DE659F5F4 /* Debug */,
+				E3D571FCB51AF6730FC836AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F57D95AE25EEA5AFEF2AA90C /* Build configuration list for PBXNativeTarget "LidSleepToggle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC5CE19D57DFF8C5673D7C3D /* Debug */,
+				E957597E4619F3B099CE2831 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3F7ABFFBE7AC02C772FD1264 /* Project object */;
+}

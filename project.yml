@@ -1,0 +1,77 @@
+name: LidSleepToggle
+options:
+  deploymentTarget:
+    macOS: "26.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.2"
+    CURRENT_PROJECT_VERSION: "6"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: Apple Development
+    DEVELOPMENT_TEAM: 67V88L98W6
+    ENABLE_HARDENED_RUNTIME: YES
+    CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    ENABLE_DEBUG_DYLIB: NO
+targets:
+  LidSleepToggle:
+    type: application
+    platform: macOS
+    sources:
+      - App
+      - Shared
+      - path: Helper/io.wgj.LidSleepToggle.Helper.plist
+        buildPhase:
+          copyFiles:
+            destination: wrapper
+            subpath: Contents/Library/LaunchDaemons
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.wgj.LidSleepToggle
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Lid Sleep Toggle
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        ENABLE_APP_SANDBOX: NO
+    dependencies:
+      - target: LidSleepToggleControl
+        embed: true
+      - target: LidSleepToggleHelper
+        embed: true
+        link: false
+        codeSign: false
+        copy:
+          destination: wrapper
+          subpath: Contents/Library/LaunchServices
+  LidSleepToggleControl:
+    type: app-extension
+    platform: macOS
+    sources:
+      - Control
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.wgj.LidSleepToggle.Control
+        INFOPLIST_FILE: Control/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Config/Control.entitlements
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+  LidSleepToggleHelper:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Helper
+        excludes: ["*.plist", "Tests"]
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.wgj.LidSleepToggle.Helper
+        GENERATE_INFOPLIST_FILE: YES
+        CREATE_INFOPLIST_SECTION_IN_BINARY: YES
+        ENABLE_APP_SANDBOX: NO
+        SKIP_INSTALL: YES
+schemes:
+  LidSleepToggle:
+    build:
+      targets:
+        LidSleepToggle: all
